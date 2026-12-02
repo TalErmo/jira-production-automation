@@ -1,6 +1,6 @@
 # Jira production automation
 
-Python scripts I used to set up and maintain the Jira project for a student game production, so the producer didn't have to create and link dozens of tasks by hand.
+Python scripts (written with Claude from my spec) that I used to set up and maintain the Jira project for a student game production, so the producer didn't have to create and link dozens of tasks by hand.
 
 | Script | What it does |
 |---|---|
